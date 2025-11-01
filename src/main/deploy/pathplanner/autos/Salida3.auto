@@ -1,0 +1,132 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "parallel",
+          "data": {
+            "commands": [
+              {
+                "type": "named",
+                "data": {
+                  "name": "Tomar_Inicial"
+                }
+              },
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Salida_03"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "DejarL4"
+          }
+        },
+        {
+          "type": "parallel",
+          "data": {
+            "commands": [
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Human01_03"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "PosicionaTomar"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "parallel",
+          "data": {
+            "commands": [
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Coral2_02"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "PosicionaDejar"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "DejarL4"
+          }
+        },
+        {
+          "type": "parallel",
+          "data": {
+            "commands": [
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Human02_02"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "PosicionaTomar"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "parallel",
+          "data": {
+            "commands": [
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Coral3_02"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "PosicionaDejar"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "DejarL4"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Human03_02"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}
